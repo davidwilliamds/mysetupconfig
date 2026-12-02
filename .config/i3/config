@@ -1,0 +1,13 @@
+# Mod key
+set $mod Mod4
+font pango:JetBrains Mono 10
+
+tiling_drag modifier titlebar
+
+floating_modifier $mod
+
+include ~/.config/i3/config.d/autostart.conf
+include ~/.config/i3/config.d/allconfig.conf
+include ~/.config/i3/config.d/monitors.conf
+include ~/.config/i3/config.d/audio.conf
+include ~/.config/i3/config.d/bar.conf
